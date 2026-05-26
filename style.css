@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=BIZ+UDGothic&family=Kaisei+Tokumin&family=M+PLUS+1:wght@100..900&family=Mochiy+Pop+One&family=Zen+Antique&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    
+
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+body {
+    background-image: url(img/kayu.jpg);
+    
+    width: 100%;
+   
+    
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 990px;
+    position: relative;
+    margin: 0 auto;
+     height: 3100px;
+    justify-content: center;
+}
+
+.container {
+    width: fit-content;
+    max-width: 990px;
+    margin: 0 auto;
+    height: 3205px;
+    display: flex;
+    justify-content: center;
+    background-image: url(img/background.jpg);
+}
+
+.cover {
+    position: absolute;
+}
+
+.judul {
+    width: 100%;
+    position: relative;
+    max-width: 990px;
+    top: 50px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+}
+
+.judul img {
+    top: 10px;
+    position: relative;
+}
+
+
+@keyframes kirikanan {
+ 0% {
+    transform: rotate(0deg);
+  }
+
+  1% {
+    transform: rotate(360deg);
+  }
+}
+
+
+.bintang {
+    top: -270px;
+    position: relative;
+    left: 1px;
+    z-index: 1;
+    width: 990px;
+    
+}
+
+
+.tiga {
+    width: fit-content;   
+    display: flex;
+    justify-content: center;
+    top: -250px;
+    position: relative;
+    z-index: 3;
+}
+
+.content {
+    padding: 20px;
+    width: 100%;
+}
+
+.content img {
+    width: fit-content;
+    margin-top: 660px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    z-index: 4;
+}
+
+.button {
+    width: 990px;
+    margin: 0 auto;
+    position: absolute;
+    top: 790px;
+    left: 0px;
+    gap: 20px;
+}
+
+.button ul {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    list-style: none;
+}
+
+.button img {
+    width: 290px;
+    transition: 0.3s;
+    display: block;
+}
+
+.button a {
+    display: inline-block;
+}
+
+.button li:hover {
+    transform: translateY(-8px) scale(1.05);
+
+}
+.button li {
+    transition: 0.2s;
+}
+
+.button li:active {
+    transform: scale (1.2);
+}
+
+@keyframes naikturun {
+    0% {transform: translateY(0);}
+    50% { transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+
+.allmenu {
+position: absolute;
+
+}
+
+#tamagoramen {
+    width: 100%;
+    position: relative;
+    margin-top: -2150px;
+}
+
+.boxtamago {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    left: 190px;
+}
+
+.imgtamago {
+    position: relative;
+    margin: auto;
+    top: -360px;
+    z-index: 10;
+}
+
+.texttamago {
+    width: fit-content;
+    position: relative;
+    text-align: center;
+    z-index: 20;
+    top: -620px;
+    left: 394px;
+}
+
+.texttamago h1 {
+   
+    top: -12px;
+    position: relative;
+    
+    font-family: "Kaisei Tokumin", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25.8px;
+    color: #c2862c;
+    letter-spacing: -3px;
+    font-style: normal;
+    line-height: -20px;
+}
+
+.texttamago h2 {
+    top: 150px;
+    position: relative;
+   
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: -1px;
+    font-size: 15px;
+}
+
+.texttamago p {
+    top: -8px;
+    position: relative;
+   
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+
+}
+
+#hirugaoramen {
+    width: 100%;
+    position: relative;
+    margin-top: -400px;
+
+}
+
+.boxhirugao {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    left: 30px;
+}
+
+.imghirugao {
+    position: relative;
+    margin: auto;
+    top: -360px;
+    display: flex;
+    justify-content: right;
+    z-index: 10;
+}
+
+.texthirugao {
+    width: fit-content;
+    position: relative;
+    
+    z-index: 20;
+    top: -620px;
+    left: 45px;
+}
+
+.texthirugao h1 {
+    top: -20px;
+    position: relative;
+    font-family: "Kaisei Tokumin", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25px;
+    color: #c2862c;
+    letter-spacing: -3px;
+    font-style: normal;
+    line-height: -20px;
+}
+
+.texthirugao h2 {
+
+    position: relative;
+    top: 110px;
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: -1px;
+    font-size: 15px;
+}
+
+.texthirugao p {
+
+    position: relative;
+
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+}
+
+#soranoiroramen {
+    width: 100%;
+    position: relative;
+    margin-top: -400px;
+}
+
+.boxsoranoiro {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    left: 190px;
+}
+
+.imgsoranoiro {
+   position: relative;
+    margin: auto;
+    top: -380px;
+    z-index: 10;
+}
+
+
+.textsoranoiro {
+    width: fit-content;
+    position: relative;
+    z-index: 20;
+    top: -620px;
+    left: 458px;
+}
+
+.textsoranoiro h1 {
+ 
+    top: -70px;
+    position: relative;
+  
+    font-family: "Kaisei Tokumin", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25.8px;
+    color: #c2862c;
+    letter-spacing: -3px;
+    font-style: normal;
+    line-height: -20px;
+}
+
+.textsoranoiro h2 {
+    top: 80px;
+    left: -25px;
+    position: relative;
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: -1px;
+    font-size: 14px;
+}
+
+.textsoranoiro p {
+    top: -60px;
+    position: relative;
+
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+}
+
+.kupon {
+     width: 100%;
+    position: relative;
+    margin-top: -500px;
+    display: flex;
+    justify-content: center;
+}
+
+.kupon img {
+    width: 800px;
+    position: relative;
+    z-index: 10;
+}
+
+
+.kupon:hover {
+    transform: translateY(-8px) scale(1.05);
+
+}
+.kupon {
+    transition: 0.2s;
+}
+
+.kupon:active {
+    transform: scale (1.2);
+}
+
+@keyframes naikturun {
+    0% {transform: translateY(0);}
+    50% { transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+
+.aksesbg {
+    width: fit-content;
+    position: relative;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.judulakses {
+    width: fit-content;
+    position: relative;
+    z-index: 20;
+    top: -300px;
+    text-align: center;
+    left: 240px;
+}
+
+.judulakses h1 {
+    position: relative;
+    font-family: "Kaisei Tokumin", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 65px;
+    color: white;
+    letter-spacing: -4px;
+}
+
+.judulakses h2 {
+
+    position: relative;
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
+
+.judulakses p {
+
+    position: relative;
+    font-family: "Zen Antique", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
